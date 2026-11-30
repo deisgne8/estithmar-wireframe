@@ -33,6 +33,24 @@ body{background:#fff}
 .group-card h3{font-size:27px;margin-top:40px}
 .group-card p{font-size:13px}
 .group-arrow{font-size:12px}
+/* Shared card rhythm: let each row's content determine its height. */
+.group-grid{gap:20px;align-items:stretch}
+.group-grid .group-card{min-height:0;min-width:0;padding:24px;gap:16px}
+.group-grid .sector-icon{display:flex;align-items:center;line-height:0}
+.group-grid .group-card h3{max-width:none;margin:0;font-size:27px;line-height:1.2}
+.group-grid .group-card p{max-width:none;margin:0;font-size:13px;line-height:1.65}
+.group-grid .group-card .proof-line{min-height:0;padding-top:16px}
+.group-grid .group-actions{margin-top:auto;padding-top:8px;gap:12px 24px;align-items:flex-end}
+.group-grid .group-actions a{white-space:nowrap}
+@supports(grid-template-rows:subgrid){
+ .group-grid .group-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:16px}
+ .group-grid .group-actions{margin-top:0;align-self:end}
+}
+@container frame (max-width:560px){
+ .group-grid .group-card{display:flex;grid-row:auto;padding:22px;gap:16px}
+ .group-grid .group-card h3{font-size:25px}
+ .group-grid .group-actions{align-self:stretch;margin-top:0}
+}
 .stats span{font-size:14px}
 .content-lines{display:flex;flex-direction:column;gap:10px;margin:12px 0;min-width:70px;width:100%}
 .content-lines i{display:block;height:6px;background:#e4e9ed;border-radius:2px;width:100%}
