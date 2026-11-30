@@ -78,7 +78,7 @@
               "url": ""
             }
           ],
-          "desc": "A place for the corporate equity story, governance narrative and regional ambition."
+          "desc": ""
         },
         {
           "title": "Five groups. One shared ambition.",
@@ -90,7 +90,7 @@
               "to": "healthcare",
               "url": "",
               "proof": "100+ robotic surgeries at The View Hospital in 2025",
-              "secondTo": "healthcare/partnerships-procurement"
+              "secondTo": "healthcare/projects-case-studies"
             },
             {
               "title": "Elegancia Services",
@@ -98,7 +98,7 @@
               "to": "services",
               "url": "",
               "proof": "450+ new contracts reported in 2025",
-              "secondTo": "services/partnerships-procurement"
+              "secondTo": "services/projects-case-studies"
             },
             {
               "title": "Elegancia Contracting & Industries",
@@ -106,7 +106,7 @@
               "to": "contracting",
               "url": "",
               "proof": "Specialist delivery across buildings and infrastructure",
-              "secondTo": "contracting/partnerships-procurement"
+              "secondTo": "contracting/projects-case-studies"
             },
             {
               "title": "Estithmar Ventures",
@@ -114,7 +114,7 @@
               "to": "ventures",
               "url": "",
               "proof": "30% electricity-use reduction reported at Al Maha Island",
-              "secondTo": "ventures/partnerships-procurement"
+              "secondTo": "ventures/projects-case-studies"
             },
             {
               "title": "Estithmar Capital",
@@ -122,7 +122,7 @@
               "to": "capital",
               "url": "",
               "proof": "A dedicated financial-investment platform launched in 2026",
-              "secondTo": "capital/partnerships-procurement"
+              "secondTo": "capital/projects-case-studies"
             }
           ],
           "desc": ""
@@ -264,7 +264,7 @@
               "title": "Saudi Vision 2030",
               "description": "Specialist delivery, destinations and local capability.",
               "example": "Destination infrastructure → Red Sea airport fit-out",
-              "to": "elegancia-arabia",
+              "to": "contracting/projects-case-studies",
               "tag": "VISION 2030"
             }
           ],
@@ -582,7 +582,7 @@
               "to": "healthcare",
               "url": "",
               "proof": "100+ robotic surgeries at The View Hospital in 2025",
-              "secondTo": "healthcare/partnerships-procurement"
+              "secondTo": "healthcare/projects-case-studies"
             },
             {
               "title": "Elegancia Services",
@@ -590,7 +590,7 @@
               "to": "services",
               "url": "",
               "proof": "450+ new contracts reported in 2025",
-              "secondTo": "services/partnerships-procurement"
+              "secondTo": "services/projects-case-studies"
             },
             {
               "title": "Elegancia Contracting & Industries",
@@ -598,7 +598,7 @@
               "to": "contracting",
               "url": "",
               "proof": "Specialist delivery across buildings and infrastructure",
-              "secondTo": "contracting/partnerships-procurement"
+              "secondTo": "contracting/projects-case-studies"
             },
             {
               "title": "Estithmar Ventures",
@@ -606,7 +606,7 @@
               "to": "ventures",
               "url": "",
               "proof": "30% electricity-use reduction reported at Al Maha Island",
-              "secondTo": "ventures/partnerships-procurement"
+              "secondTo": "ventures/projects-case-studies"
             },
             {
               "title": "Estithmar Capital",
@@ -614,7 +614,7 @@
               "to": "capital",
               "url": "",
               "proof": "A dedicated financial-investment platform launched in 2026",
-              "secondTo": "capital/partnerships-procurement"
+              "secondTo": "capital/projects-case-studies"
             }
           ],
           "desc": ""
@@ -754,62 +754,53 @@
             {
               "title": "Apex Health",
               "description": "The group’s healthcare platform, connecting hospital operations and clinical expertise.",
-              "to": "",
               "url": "https://apexhealth-intl.com/"
             },
             {
               "title": "The View Hospital",
               "description": "A Qatar hospital developed with an international clinical partnership with Cedars-Sinai.",
-              "to": "",
               "url": "https://theviewhospital.com/"
             },
             {
               "title": "Korean Medical Center (KMC)",
               "description": "Specialist Korean medical expertise in Lusail, Qatar.",
-              "to": "",
               "url": "https://kmcdoha.com/"
             },
             {
               "title": "Military Medical City Hospital",
               "description": "A healthcare campus west of Doha serving military and civilian communities.",
-              "to": "",
               "url": "https://mmch.qa/"
             },
             {
               "title": "Al Nasiriya Teaching Hospital, Iraq",
               "description": "A teaching hospital in Iraq supported by Apex Health’s operating expertise.",
-              "to": "",
               "url": "https://www.apexhealth-intl.com/hospitals-and-clinics/al-nasiriya-teaching-hospital"
             },
             {
               "title": "Imam Al Hasan Al Mujtaba Teaching Hospital, Iraq",
               "description": "Hospital services in Karbala, Iraq, within the Apex Health network.",
-              "to": "",
               "url": "https://www.apexhealth-intl.com/hospitals-and-clinics/imam-al-hasan-al-mujtaba-teaching-hospital"
             },
             {
               "title": "Misrata Hospital for Cardiovascular Disease and Surgery, Libya",
               "description": "Specialist cardiovascular care in Misrata, Libya.",
-              "to": "",
               "url": "https://www.apexhealth-intl.com/hospitals-and-clinics/misrata-hospital-for-cardiovascular-disease-and-surgery"
             },
             {
               "title": "Algerian Qatari German Hospital, Algeria",
               "description": "A hospital development bringing specialist care to Algeria.",
-              "to": "",
               "url": "https://www.apexhealth-intl.com/hospitals-and-clinics/algerian-qatari-german-hospital"
             },
             {
               "title": "Baghdad International Hospital, Iraq",
               "description": "A hospital development in Baghdad’s Al-Zaafaraniyah district.",
-              "to": "",
               "url": "https://www.apexhealth-intl.com/hospitals-and-clinics/baghdad-international-hospital"
             }
           ],
           "desc": ""
         },
         {
-          "title": "Flagship projects & case studies",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -952,6 +943,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "healthcare/projects-case-studies"
+        },
+        {
           "title": "Partner with us",
           "description": "",
           "to": "contact",
@@ -1060,7 +1055,7 @@
           "desc": ""
         },
         {
-          "title": "Flagship projects & case studies",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -1208,6 +1203,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "services/projects-case-studies"
+        },
+        {
           "title": "Partner with us",
           "description": "",
           "to": "contact",
@@ -1337,27 +1336,20 @@
               "url": ""
             },
             {
-              "title": "Elegancia Arabia",
-              "description": "Specialist contracting in Saudi Arabia.",
-              "to": "elegancia-arabia"
-            },
-            {
               "title": "CESCO",
               "description": "A specialist business within Estithmar’s contracting portfolio, with roots in Trelco dating to the 1970s.",
-              "to": "cesco",
-              "url": ""
+              "url": "https://cesco.com.qa/"
             },
             {
               "title": "Al Bidda Industries & Services",
               "description": "Switchgear and distribution solutions for industrial, commercial and residential applications.",
-              "to": "al-bidda",
-              "url": ""
+              "url": "https://albiddagroup.com/albidda-switchgear/"
             }
           ],
           "desc": ""
         },
         {
-          "title": "Flagship projects & case studies",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -1500,6 +1492,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "contracting/projects-case-studies"
+        },
+        {
           "title": "Partner with us",
           "description": "",
           "to": "contact",
@@ -1577,38 +1573,38 @@
             {
               "title": "Al Maha Island",
               "description": "A leisure and hospitality destination in Qatar developed with Qatari Diar and Qatar Tourism.",
-              "to": "al-maha-island"
+              "url": "https://almahaisland.com/"
             },
             {
               "title": "Lusail Winter Wonderland",
               "description": "A seasonal entertainment destination on Al Maha Island.",
-              "to": "lusail-winter-wonderland"
+              "url": "https://lusailwinterwonderland.com/"
             },
             {
               "title": "Katara Hills Doha",
               "description": "Private hospitality experiences set within Katara’s green landscape.",
-              "to": "katara-hills-doha"
+              "url": "https://www.hilton.com/en/hotels/dohqkol-katara-hills-doha/"
             },
             {
               "title": "Maysan Doha",
               "description": "A hospitality and spa destination in Aspire Doha, operated under Hilton’s LXR brand.",
-              "to": "maysan-doha"
+              "url": "https://www.hilton.com/en/hotels/dohpaol-maysan-doha/"
             },
             {
               "title": "Rosewood Maldives",
               "description": "A resort development within the Maldives portfolio.",
-              "to": "rosewood-maldives"
+              "url": "https://www.rosewoodhotels.com/en/ranfaru"
             },
             {
               "title": "Rixos Baghdad Hotel & Residences",
               "description": "A hotel and residential development in Baghdad, Iraq.",
-              "to": "rixos-baghdad-hotel-residences"
+              "url": "https://rixosbaghdadresidences.com/"
             }
           ],
           "desc": ""
         },
         {
-          "title": "Flagship projects & case studies",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -1740,6 +1736,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "ventures/projects-case-studies"
+        },
+        {
           "title": "Partner with us",
           "description": "",
           "to": "contact",
@@ -1817,18 +1817,18 @@
             {
               "title": "Al-Masarif Holding",
               "description": "Explore financial services and institutional investment within the Capital portfolio.",
-              "to": "al-masarif-holding"
+              "url": "https://estithmarcapital.com/"
             },
             {
               "title": "Shahba Bank",
               "description": "Connect with the Capital team for banking and institutional enquiries.",
-              "to": "shahba-bank"
+              "url": "https://estithmarcapital.com/"
             }
           ],
           "desc": ""
         },
         {
-          "title": "Flagship projects & case studies",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -1976,6 +1976,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "capital/projects-case-studies"
+        },
+        {
           "title": "Partner with us",
           "description": "",
           "to": "contact",
@@ -2072,7 +2076,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -2174,6 +2178,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "facilities-management/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -2270,7 +2278,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -2372,6 +2380,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "catering/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -2468,7 +2480,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -2570,6 +2582,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "resources/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -2666,7 +2682,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -2768,6 +2784,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "marine/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -2864,7 +2884,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -2966,6 +2986,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "gabro/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -3062,7 +3086,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -3164,6 +3188,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "mep/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -3260,7 +3288,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -3362,6 +3390,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "landscape/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -3458,7 +3490,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -3560,6 +3592,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "fit-out/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -3656,7 +3692,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -3758,6 +3794,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "kitchens/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -3854,7 +3894,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -3956,6 +3996,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "water-solutions/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -4052,7 +4096,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -4154,6 +4198,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "data-centers/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -4250,7 +4298,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -4352,6 +4400,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "steel/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -4448,7 +4500,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -4550,6 +4602,10 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "joinery/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
@@ -4646,7 +4702,7 @@
           "desc": ""
         },
         {
-          "title": "Projects & experience",
+          "title": "Projects & case studies",
           "kind": "projects",
           "items": [
             {
@@ -4748,159 +4804,13 @@
           "url": ""
         },
         {
+          "title": "Explore projects",
+          "to": "stones/projects-case-studies"
+        },
+        {
           "title": "Contact the team",
           "description": "",
           "to": "contact",
-          "url": ""
-        }
-      ]
-    },
-    {
-      "id": "cesco",
-      "title": "CESCO",
-      "category": "Company introductions",
-      "eyebrow": "Contracting & Industries",
-      "headline": "CESCO",
-      "description": "Part of Elegancia Contracting & Industries.",
-      "sections": [
-        {
-          "title": "Company overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "CESCO",
-              "description": "A specialist business within Estithmar’s contracting portfolio, with roots in Trelco dating to the 1970s."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore the company",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit company website",
-              "description": "",
-              "to": "",
-              "url": "https://cesco.com.qa/"
-            }
-          ],
-          "desc": "Discover more about CESCO on its dedicated website."
-        },
-        {
-          "title": "Connect with the group",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Explore Contracting & Industries",
-              "description": "Explore explore contracting & industries and find the information or team you need.",
-              "to": "contracting",
-              "url": ""
-            },
-            {
-              "title": "Discuss a partnership",
-              "description": "Connect with the group to discuss a business opportunity or collaboration.",
-              "to": "contact",
-              "url": ""
-            },
-            {
-              "title": "Become a supplier",
-              "description": "Follow the supplier registration journey and review the information needed to get started.",
-              "to": "procurement",
-              "url": ""
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "parent": "contracting",
-      "heroMedia": "CESCO",
-      "actions": [
-        {
-          "title": "Visit company website",
-          "description": "",
-          "to": "",
-          "url": "https://cesco.com.qa/"
-        },
-        {
-          "title": "Company overview",
-          "description": "",
-          "to": "cesco/company-overview",
-          "url": ""
-        }
-      ]
-    },
-    {
-      "id": "al-bidda",
-      "title": "Al Bidda Industries & Services",
-      "category": "Company introductions",
-      "eyebrow": "Contracting & Industries",
-      "headline": "Al Bidda Industries & Services",
-      "description": "Part of Elegancia Contracting & Industries.",
-      "sections": [
-        {
-          "title": "Company overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Al Bidda Industries & Services",
-              "description": "Switchgear and distribution solutions for industrial, commercial and residential applications."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore the company",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit company website",
-              "description": "",
-              "to": "",
-              "url": "https://albiddagroup.com/albidda-switchgear/"
-            }
-          ],
-          "desc": "Discover more about Al Bidda Industries & Services on its dedicated website."
-        },
-        {
-          "title": "Connect with the group",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Explore Contracting & Industries",
-              "description": "Explore explore contracting & industries and find the information or team you need.",
-              "to": "contracting",
-              "url": ""
-            },
-            {
-              "title": "Discuss a partnership",
-              "description": "Connect with the group to discuss a business opportunity or collaboration.",
-              "to": "contact",
-              "url": ""
-            },
-            {
-              "title": "Become a supplier",
-              "description": "Follow the supplier registration journey and review the information needed to get started.",
-              "to": "procurement",
-              "url": ""
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "parent": "contracting",
-      "heroMedia": "Al Bidda Industries & Services",
-      "actions": [
-        {
-          "title": "Visit company website",
-          "description": "",
-          "to": "",
-          "url": "https://albiddagroup.com/albidda-switchgear/"
-        },
-        {
-          "title": "Company overview",
-          "description": "",
-          "to": "al-bidda/company-overview",
           "url": ""
         }
       ]
@@ -5001,7 +4911,7 @@
               "title": "Saudi Vision 2030",
               "description": "Specialist delivery, destinations and local capability.",
               "example": "Destination infrastructure → Red Sea airport fit-out",
-              "to": "elegancia-arabia",
+              "to": "contracting/projects-case-studies",
               "tag": "VISION 2030"
             },
             {
@@ -7288,719 +7198,6 @@
       ]
     },
     {
-      "id": "al-maha-island",
-      "title": "Al Maha Island",
-      "headline": "Al Maha Island.",
-      "description": "A leisure and hospitality destination in Qatar developed with Qatari Diar and Qatar Tourism.",
-      "eyebrow": "Al Maha Island",
-      "parent": "ventures",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Al Maha Island",
-              "description": "A leisure and hospitality destination in Qatar developed with Qatari Diar and Qatar Tourism."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Ventures",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "ventures"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit dedicated website",
-              "description": "",
-              "url": "https://almahaisland.com/"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore al maha island",
-          "description": "",
-          "to": "al-maha-island/overview"
-        }
-      ]
-    },
-    {
-      "id": "lusail-winter-wonderland",
-      "title": "Lusail Winter Wonderland",
-      "headline": "Lusail Winter Wonderland.",
-      "description": "A seasonal entertainment destination on Al Maha Island.",
-      "eyebrow": "Lusail Winter Wonderland",
-      "parent": "ventures",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Lusail Winter Wonderland",
-              "description": "A seasonal entertainment destination on Al Maha Island."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Ventures",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "ventures"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit dedicated website",
-              "description": "",
-              "url": "https://lusailwinterwonderland.com/"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore lusail winter wonderland",
-          "description": "",
-          "to": "lusail-winter-wonderland/overview"
-        }
-      ]
-    },
-    {
-      "id": "katara-hills-doha",
-      "title": "Katara Hills Doha",
-      "headline": "Katara Hills Doha.",
-      "description": "Private hospitality experiences set within Katara’s green landscape.",
-      "eyebrow": "Katara Hills Doha",
-      "parent": "ventures",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Katara Hills Doha",
-              "description": "Private hospitality experiences set within Katara’s green landscape."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Ventures",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "ventures"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit dedicated website",
-              "description": "",
-              "url": "https://www.hilton.com/en/hotels/dohqkol-katara-hills-doha/"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore katara hills doha",
-          "description": "",
-          "to": "katara-hills-doha/overview"
-        }
-      ]
-    },
-    {
-      "id": "maysan-doha",
-      "title": "Maysan Doha",
-      "headline": "Maysan Doha.",
-      "description": "A hospitality and spa destination in Aspire Doha, operated under Hilton’s LXR brand.",
-      "eyebrow": "Maysan Doha",
-      "parent": "ventures",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Maysan Doha",
-              "description": "A hospitality and spa destination in Aspire Doha, operated under Hilton’s LXR brand."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Ventures",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "ventures"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit dedicated website",
-              "description": "",
-              "url": "https://www.hilton.com/en/hotels/dohpaol-maysan-doha/"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore maysan doha",
-          "description": "",
-          "to": "maysan-doha/overview"
-        }
-      ]
-    },
-    {
-      "id": "rosewood-maldives",
-      "title": "Rosewood Maldives",
-      "headline": "Rosewood Maldives.",
-      "description": "A resort development within the Maldives portfolio.",
-      "eyebrow": "Rosewood Maldives",
-      "parent": "ventures",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Rosewood Maldives",
-              "description": "A resort development within the Maldives portfolio."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Ventures",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "ventures"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit dedicated website",
-              "description": "",
-              "url": "https://www.rosewoodhotels.com/en/ranfaru"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore rosewood maldives",
-          "description": "",
-          "to": "rosewood-maldives/overview"
-        }
-      ]
-    },
-    {
-      "id": "rixos-baghdad-hotel-residences",
-      "title": "Rixos Baghdad Hotel & Residences",
-      "headline": "Rixos Baghdad Hotel & Residences.",
-      "description": "A hotel and residential development in Baghdad, Iraq.",
-      "eyebrow": "Rixos Baghdad Hotel & Residences",
-      "parent": "ventures",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Rixos Baghdad Hotel & Residences",
-              "description": "A hotel and residential development in Baghdad, Iraq."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Ventures",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "ventures"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Visit dedicated website",
-              "description": "",
-              "url": "https://rixosbaghdadresidences.com/"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore rixos baghdad hotel & residences",
-          "description": "",
-          "to": "rixos-baghdad-hotel-residences/overview"
-        }
-      ]
-    },
-    {
-      "id": "al-masarif-holding",
-      "title": "Al-Masarif Holding",
-      "headline": "Al-Masarif Holding.",
-      "description": "Explore financial services and institutional investment within the Capital portfolio.",
-      "eyebrow": "Al-Masarif Holding",
-      "parent": "capital",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Al-Masarif Holding",
-              "description": "Explore financial services and institutional investment within the Capital portfolio."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Capital",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "capital"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Explore the Capital portfolio",
-              "description": "",
-              "url": "https://estithmarholding.com/Businesses/EstithmarCapital"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore al-masarif holding",
-          "description": "",
-          "to": "al-masarif-holding/overview"
-        }
-      ]
-    },
-    {
-      "id": "shahba-bank",
-      "title": "Shahba Bank",
-      "headline": "Shahba Bank.",
-      "description": "Connect with the Capital team for banking and institutional enquiries.",
-      "eyebrow": "Shahba Bank",
-      "parent": "capital",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Shahba Bank",
-              "description": "Connect with the Capital team for banking and institutional enquiries."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Part of Estithmar Capital",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Our wider portfolio",
-              "description": "Explore related businesses and connected capabilities.",
-              "to": "capital"
-            },
-            {
-              "title": "Partnership enquiries",
-              "description": "Connect with our team about opportunities.",
-              "to": "contact?intent=General"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Explore further",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Explore the Capital portfolio",
-              "description": "",
-              "url": "https://estithmarholding.com/Businesses/EstithmarCapital"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore shahba bank",
-          "description": "",
-          "to": "shahba-bank/overview"
-        }
-      ]
-    },
-    {
-      "id": "elegancia-arabia",
-      "title": "Elegancia Arabia",
-      "headline": "Specialist expertise.\nSaudi ambition.",
-      "description": "Specialist contracting for major destinations and infrastructure programmes in Saudi Arabia.",
-      "eyebrow": "Elegancia Arabia",
-      "parent": "contracting",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Business overview",
-          "kind": "split",
-          "items": [
-            {
-              "title": "Saudi capability, connected to the group",
-              "description": "Elegancia Arabia brings specialist contracting expertise to major developments in Saudi Arabia, supported by Estithmar’s wider engineering and industrial businesses."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Impact at a glance",
-          "kind": "stats",
-          "items": [
-            {
-              "value": "SAR 829m",
-              "label": "Qiddiya mechanical works contract · 2026"
-            },
-            {
-              "value": "2025",
-              "label": "RSG Contractor Quality Team recognition"
-            },
-            {
-              "value": "KSA",
-              "label": "Saudi project focus"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Our capabilities",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Mechanical & electrical systems",
-              "description": "Coordinated building services for complex developments."
-            },
-            {
-              "title": "Interiors & fit-out",
-              "description": "Specialist finishes across hospitality and infrastructure."
-            },
-            {
-              "title": "Project delivery",
-              "description": "Quality, site coordination and technical execution."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Projects & recognition",
-          "kind": "projects",
-          "items": [
-            {
-              "title": "Red Sea airport landside fit-out",
-              "description": "Interior finishes across back- and front-of-house areas.",
-              "location": "Across operating markets",
-              "scope": "Service capability",
-              "year": "Ongoing",
-              "outcome": "Explore capabilities and discuss your project requirements.",
-              "url": "https://estithmarholding.com/media/read/247",
-              "group": "Elegancia Contracting & Industries"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Work with us",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Saudi careers",
-              "description": "",
-              "to": "ksa-careers"
-            },
-            {
-              "title": "Contact procurement",
-              "description": "",
-              "to": "procurement/contact-procurement"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Strategic contribution",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Specialist engineering",
-              "description": "Bring technical execution and interfaces together on complex projects."
-            },
-            {
-              "title": "National development",
-              "description": "Support major destination and infrastructure programmes through contracted delivery."
-            },
-            {
-              "title": "Quality & safety",
-              "description": "Plan, monitor and coordinate work around project requirements."
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Leadership & people",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Group leadership",
-              "description": "Meet the leadership of Elegancia Contracting & Industries.",
-              "to": "contracting/leadership-team"
-            },
-            {
-              "title": "Saudi careers",
-              "description": "Explore engineering, project and professional roles.",
-              "to": "ksa-careers"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Capabilities & resources",
-          "kind": "downloads",
-          "items": [
-            "Elegancia Contracting & Industries capability overview"
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Careers & procurement",
-          "kind": "cards",
-          "items": [
-            {
-              "title": "Supplier opportunities",
-              "description": "Explore categories and the registration process.",
-              "to": "procurement"
-            },
-            {
-              "title": "Current vacancies",
-              "description": "Apply through the dedicated careers portal.",
-              "externalKey": "careers"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore elegancia arabia",
-          "description": "",
-          "to": "elegancia-arabia/our-capabilities"
-        }
-      ]
-    },
-    {
-      "id": "projects",
-      "title": "Projects & impact",
-      "headline": "Expertise\nin action.",
-      "description": "Explore selected developments, milestones and specialist assignments across our portfolio.",
-      "eyebrow": "Projects & impact",
-      "parent": "groups",
-      "category": "Content",
-      "sections": [
-        {
-          "title": "Explore projects",
-          "kind": "project-directory",
-          "items": [
-            {
-              "title": "The View Hospital",
-              "description": "International clinical collaboration in Qatar.",
-              "group": "Healthcare",
-              "location": "Qatar",
-              "scope": "Hospital development & operation",
-              "year": "2022 opening",
-              "outcome": "100+ robotic surgeries reported in 2025",
-              "url": "https://theviewhospital.com/"
-            },
-            {
-              "title": "Baghdad International Hospital",
-              "description": "Healthcare development overlooking the Tigris.",
-              "group": "Healthcare",
-              "location": "Iraq",
-              "scope": "Hospital development",
-              "year": "2025 groundbreaking",
-              "outcome": "100,000 m² planned project area",
-              "url": "https://estithmarholding.com/media/read/244"
-            },
-            {
-              "title": "Al Maha Island",
-              "description": "Leisure, dining and entertainment in Lusail.",
-              "group": "Estithmar Ventures",
-              "location": "Qatar",
-              "scope": "Destination development & operation",
-              "year": "2022 opening",
-              "outcome": "30% electricity-use reduction reported in ESG disclosures",
-              "url": "https://almahaisland.com/"
-            },
-            {
-              "title": "Red Sea airport landside fit-out",
-              "description": "Interior finishes delivered through Elegancia Arabia.",
-              "group": "Elegancia Contracting & Industries",
-              "location": "Saudi Arabia",
-              "scope": "Fit-out & specialist finishes",
-              "year": "2025 recognition",
-              "outcome": "Contractor Quality Team award from Red Sea Global",
-              "url": "https://estithmarholding.com/media/read/247"
-            },
-            {
-              "title": "MEEZA data centre",
-              "description": "Infrastructure supporting AI-ready data services.",
-              "group": "Elegancia Contracting & Industries",
-              "location": "Qatar",
-              "scope": "Turnkey data-centre construction",
-              "year": "2026 contract award",
-              "outcome": "Contract value exceeding QAR 500 million",
-              "url": "https://estithmarholding.com/media/read/265"
-            }
-          ],
-          "desc": ""
-        },
-        {
-          "title": "Discuss your project",
-          "kind": "cta",
-          "items": [
-            {
-              "title": "Partner with us",
-              "description": "",
-              "to": "contact"
-            }
-          ],
-          "desc": ""
-        }
-      ],
-      "actions": [
-        {
-          "title": "Explore projects & impact",
-          "description": "",
-          "to": "projects/explore-projects"
-        }
-      ]
-    },
-    {
       "id": "footprint",
       "title": "Global presence",
       "headline": "Rooted in Qatar.\nConnected internationally.",
@@ -8046,7 +7243,8 @@
               "scope": "Hospital development & operation",
               "year": "2022 opening",
               "outcome": "100+ robotic surgeries reported in 2025",
-              "url": "https://theviewhospital.com/"
+              "url": "https://theviewhospital.com/",
+              "to": "healthcare/projects-case-studies"
             },
             {
               "title": "Baghdad International Hospital",
@@ -8056,7 +7254,8 @@
               "scope": "Hospital development",
               "year": "2025 groundbreaking",
               "outcome": "100,000 m² planned project area",
-              "url": "https://estithmarholding.com/media/read/244"
+              "url": "https://estithmarholding.com/media/read/244",
+              "to": "healthcare/projects-case-studies"
             },
             {
               "title": "Al Maha Island",
@@ -8066,7 +7265,8 @@
               "scope": "Destination development & operation",
               "year": "2022 opening",
               "outcome": "30% electricity-use reduction reported in ESG disclosures",
-              "url": "https://almahaisland.com/"
+              "url": "https://almahaisland.com/",
+              "to": "ventures/projects-case-studies"
             }
           ],
           "desc": ""
@@ -8374,7 +7574,7 @@
               "title": "Saudi Vision 2030",
               "description": "Specialist delivery, destinations and local capability.",
               "example": "Destination infrastructure → Red Sea airport fit-out",
-              "to": "elegancia-arabia",
+              "to": "contracting/projects-case-studies",
               "tag": "VISION 2030"
             },
             {
@@ -8399,7 +7599,8 @@
               "scope": "Hospital development & operation",
               "year": "2022 opening",
               "outcome": "100+ robotic surgeries reported in 2025",
-              "url": "https://theviewhospital.com/"
+              "url": "https://theviewhospital.com/",
+              "to": "healthcare/projects-case-studies"
             },
             {
               "title": "Baghdad International Hospital",
@@ -8409,7 +7610,8 @@
               "scope": "Hospital development",
               "year": "2025 groundbreaking",
               "outcome": "100,000 m² planned project area",
-              "url": "https://estithmarholding.com/media/read/244"
+              "url": "https://estithmarholding.com/media/read/244",
+              "to": "healthcare/projects-case-studies"
             },
             {
               "title": "Al Maha Island",
@@ -8419,7 +7621,8 @@
               "scope": "Destination development & operation",
               "year": "2022 opening",
               "outcome": "30% electricity-use reduction reported in ESG disclosures",
-              "url": "https://almahaisland.com/"
+              "url": "https://almahaisland.com/",
+              "to": "ventures/projects-case-studies"
             },
             {
               "title": "Red Sea airport landside fit-out",
@@ -8429,7 +7632,8 @@
               "scope": "Fit-out & specialist finishes",
               "year": "2025 recognition",
               "outcome": "Contractor Quality Team award from Red Sea Global",
-              "url": "https://estithmarholding.com/media/read/247"
+              "url": "https://estithmarholding.com/media/read/247",
+              "to": "contracting/projects-case-studies"
             }
           ],
           "desc": ""
@@ -8500,7 +7704,8 @@
               "scope": "Fit-out & specialist finishes",
               "year": "2025 recognition",
               "outcome": "Contractor Quality Team award from Red Sea Global",
-              "url": "https://estithmarholding.com/media/read/247"
+              "url": "https://estithmarholding.com/media/read/247",
+              "to": "contracting/projects-case-studies"
             }
           ],
           "desc": ""
@@ -9036,6 +8241,78 @@
       "short": "Capital",
       "desc": "Financial investments and long-term value creation.",
       "external": "https://estithmarcapital.com/"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "facilities-management",
+      "title": "Elegancia Facilities Management",
+      "parent": "services"
+    },
+    {
+      "id": "catering",
+      "title": "Elegancia Catering",
+      "parent": "services"
+    },
+    {
+      "id": "resources",
+      "title": "Elegancia Resources",
+      "parent": "services"
+    },
+    {
+      "id": "marine",
+      "title": "Elegancia Marine",
+      "parent": "services"
+    },
+    {
+      "id": "gabro",
+      "title": "Elegancia Gabro",
+      "parent": "services"
+    },
+    {
+      "id": "mep",
+      "title": "Elegancia MEP",
+      "parent": "contracting"
+    },
+    {
+      "id": "landscape",
+      "title": "Elegancia Landscape",
+      "parent": "contracting"
+    },
+    {
+      "id": "fit-out",
+      "title": "Elegancia Fit-Out",
+      "parent": "contracting"
+    },
+    {
+      "id": "kitchens",
+      "title": "Elegancia Kitchens",
+      "parent": "contracting"
+    },
+    {
+      "id": "water-solutions",
+      "title": "Elegancia Water Solutions",
+      "parent": "contracting"
+    },
+    {
+      "id": "data-centers",
+      "title": "Elegancia Data Centers",
+      "parent": "contracting"
+    },
+    {
+      "id": "steel",
+      "title": "Elegancia Steel",
+      "parent": "contracting"
+    },
+    {
+      "id": "joinery",
+      "title": "Elegancia Joinery",
+      "parent": "contracting"
+    },
+    {
+      "id": "stones",
+      "title": "Elegancia Stones",
+      "parent": "contracting"
     }
   ],
   "external": {
@@ -9916,7 +9193,8 @@
       "scope": "Hospital development & operation",
       "year": "2022 opening",
       "outcome": "100+ robotic surgeries reported in 2025",
-      "url": "https://theviewhospital.com/"
+      "url": "https://theviewhospital.com/",
+      "to": "healthcare/projects-case-studies"
     },
     {
       "title": "Baghdad International Hospital",
@@ -9926,7 +9204,8 @@
       "scope": "Hospital development",
       "year": "2025 groundbreaking",
       "outcome": "100,000 m² planned project area",
-      "url": "https://estithmarholding.com/media/read/244"
+      "url": "https://estithmarholding.com/media/read/244",
+      "to": "healthcare/projects-case-studies"
     },
     {
       "title": "Al Maha Island",
@@ -9936,7 +9215,8 @@
       "scope": "Destination development & operation",
       "year": "2022 opening",
       "outcome": "30% electricity-use reduction reported in ESG disclosures",
-      "url": "https://almahaisland.com/"
+      "url": "https://almahaisland.com/",
+      "to": "ventures/projects-case-studies"
     },
     {
       "title": "Red Sea airport landside fit-out",
@@ -9946,7 +9226,8 @@
       "scope": "Fit-out & specialist finishes",
       "year": "2025 recognition",
       "outcome": "Contractor Quality Team award from Red Sea Global",
-      "url": "https://estithmarholding.com/media/read/247"
+      "url": "https://estithmarholding.com/media/read/247",
+      "to": "contracting/projects-case-studies"
     },
     {
       "title": "MEEZA data centre",
@@ -9956,7 +9237,8 @@
       "scope": "Turnkey data-centre construction",
       "year": "2026 contract award",
       "outcome": "Contract value exceeding QAR 500 million",
-      "url": "https://estithmarholding.com/media/read/265"
+      "url": "https://estithmarholding.com/media/read/265",
+      "to": "contracting/projects-case-studies"
     }
   ],
   "countries": [
@@ -9983,7 +9265,8 @@
           "scope": "Hospital development & operation",
           "year": "2022 opening",
           "outcome": "100+ robotic surgeries reported in 2025",
-          "url": "https://theviewhospital.com/"
+          "url": "https://theviewhospital.com/",
+          "to": "healthcare/projects-case-studies"
         },
         {
           "title": "Al Maha Island",
@@ -9993,7 +9276,8 @@
           "scope": "Destination development & operation",
           "year": "2022 opening",
           "outcome": "30% electricity-use reduction reported in ESG disclosures",
-          "url": "https://almahaisland.com/"
+          "url": "https://almahaisland.com/",
+          "to": "ventures/projects-case-studies"
         },
         {
           "title": "MEEZA data centre",
@@ -10003,7 +9287,8 @@
           "scope": "Turnkey data-centre construction",
           "year": "2026 contract award",
           "outcome": "Contract value exceeding QAR 500 million",
-          "url": "https://estithmarholding.com/media/read/265"
+          "url": "https://estithmarholding.com/media/read/265",
+          "to": "contracting/projects-case-studies"
         }
       ]
     },
@@ -10027,7 +9312,8 @@
           "scope": "Fit-out & specialist finishes",
           "year": "2025 recognition",
           "outcome": "Contractor Quality Team award from Red Sea Global",
-          "url": "https://estithmarholding.com/media/read/247"
+          "url": "https://estithmarholding.com/media/read/247",
+          "to": "contracting/projects-case-studies"
         }
       ]
     },
@@ -10077,7 +9363,8 @@
           "scope": "Hospital development",
           "year": "2025 groundbreaking",
           "outcome": "100,000 m² planned project area",
-          "url": "https://estithmarholding.com/media/read/244"
+          "url": "https://estithmarholding.com/media/read/244",
+          "to": "healthcare/projects-case-studies"
         }
       ]
     },
@@ -10414,5 +9701,38 @@
       "description": "",
       "url": "https://www.youtube.com/results?search_query=Estithmar+Holding"
     }
-  ]
+  ],
+  "routeAliases": {
+    "projects": "groups",
+    "elegancia-arabia": "contracting/projects-case-studies",
+    "cesco": "contracting/businesses-capabilities",
+    "al-bidda": "contracting/businesses-capabilities",
+    "al-maha-island": "ventures/destinations-projects",
+    "lusail-winter-wonderland": "ventures/destinations-projects",
+    "katara-hills-doha": "ventures/destinations-projects",
+    "maysan-doha": "ventures/destinations-projects",
+    "rosewood-maldives": "ventures/destinations-projects",
+    "rixos-baghdad-hotel-residences": "ventures/destinations-projects",
+    "al-masarif-holding": "capital/businesses-capabilities",
+    "shahba-bank": "capital/businesses-capabilities",
+    "landscape/projects-experience": "landscape/projects-case-studies",
+    "joinery/projects-experience": "joinery/projects-case-studies",
+    "facilities-management/projects-experience": "facilities-management/projects-case-studies",
+    "services/flagship-projects-case-studies": "services/projects-case-studies",
+    "data-centers/projects-experience": "data-centers/projects-case-studies",
+    "resources/projects-experience": "resources/projects-case-studies",
+    "mep/projects-experience": "mep/projects-case-studies",
+    "stones/projects-experience": "stones/projects-case-studies",
+    "water-solutions/projects-experience": "water-solutions/projects-case-studies",
+    "healthcare/flagship-projects-case-studies": "healthcare/projects-case-studies",
+    "fit-out/projects-experience": "fit-out/projects-case-studies",
+    "steel/projects-experience": "steel/projects-case-studies",
+    "contracting/flagship-projects-case-studies": "contracting/projects-case-studies",
+    "marine/projects-experience": "marine/projects-case-studies",
+    "ventures/flagship-projects-case-studies": "ventures/projects-case-studies",
+    "kitchens/projects-experience": "kitchens/projects-case-studies",
+    "capital/flagship-projects-case-studies": "capital/projects-case-studies",
+    "gabro/projects-experience": "gabro/projects-case-studies",
+    "catering/projects-experience": "catering/projects-case-studies"
+  }
 }

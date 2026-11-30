@@ -1,6 +1,6 @@
 # Estithmar website wireframe
 
-Interactive website prototype with 64 routes, dropdown navigation, content filters, project and leadership profiles, downloadable resources and responsive layouts.
+Interactive website prototype with 52 routes, dropdown navigation, content filters, embedded case studies and leadership profiles, downloadable resources and responsive layouts.
 
 **Website:** https://deisgne8.github.io/estithmar-wireframe/
 
@@ -21,6 +21,14 @@ python3 -m http.server 8765
 Open http://localhost:8765/. Commit the rebuilt `index.html` with source changes.
 GitHub Pages publishes the root of `main`. `.nojekyll` preserves the static site as supplied.
 Hash-based routing works under the repository Pages path without server rewrites.
+
+## Cluster structure
+
+Five group pages and fourteen business pages follow the client scope: Healthcare (1),
+Elegancia Services (6), Contracting & Industries (10), Ventures (1), and Capital (1).
+The cluster overview is additional to those 19 pages. Projects and case studies sit within
+each group and business page. Healthcare organisations, CESCO, Al Bidda and the six
+Ventures properties link directly to their existing websites. Capital links to its dedicated site.
 
 ## Prototype behaviour
 

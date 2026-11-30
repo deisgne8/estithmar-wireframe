@@ -88,7 +88,9 @@ function cardData(title,to){return {title,to};}
 
 function render(){
  const raw=location.hash.slice(1)||'home';
- const [path,query='']=raw.split('?');
+ let [path,query='']=raw.split('?');
+ const alias=D.routeAliases[path]||D.routeAliases[path.split('/')[0]];
+ if(alias){path=alias;history.replaceState(null,'','#'+path+(query?'?'+query:''));}
  const [id,anchor]=path.split('/');
  let p=D.pages.find(x=>x.id===id)||D.pages[0];
  state.story=new URLSearchParams(query).get('story')||D.news[0].id;
@@ -142,7 +144,7 @@ function actionDialog(type,title){
   const c=findContent(title,'people');return dialog(title,`${media(title,'dialog-portrait')}<p class="profile-role">${esc(c?.description||'Our people')}</p><p>${esc(c?.bio||'Explore the team and its areas of expertise.')}</p>${c?.url?action({title:'View official profile',url:c.url},'button secondary'):link(c?.to||'contact','Connect with the team →','button secondary')}`);
  }
  if(type==='case-study'){
-  const c=D.projects.find(x=>x.title===title)||findContent(title,'projects');return dialog(title,`${media(title)}${c?projectFacts(c):''}${(c?.body||[c?.description||'Explore the project and its wider context.']).map(t=>`<p>${esc(t)}</p>`).join('')}${c?.url?action({title:'Visit dedicated website',url:c.url},'button secondary'):link('contact','Discuss a similar requirement →','button secondary')}`);
+  const c=findContent(title,'projects')||D.projects.find(x=>x.title===title);return dialog(title,`${media(title)}${c?projectFacts(c):''}${(c?.body||[c?.description||'Explore the project and its wider context.']).map(t=>`<p>${esc(t)}</p>`).join('')}${c?.url?action({title:'Visit dedicated website',url:c.url},'button secondary'):link('contact','Discuss a similar requirement →','button secondary')}`);
  }
  if(type==='download'){
   const d=D.documents[title];if(d?.to)return dialog(d.title,`<p>${esc(d.description)}</p>${link(d.to,'Contact the team →','button')}`);if(d)return dialog(d.title,`<p>${esc(d.description)}</p>${action({title:'Open resource',url:d.url},'button')}`);
