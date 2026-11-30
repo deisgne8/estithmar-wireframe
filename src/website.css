@@ -84,6 +84,7 @@ body{background:#fff}
 
 /* Supplied visual references: sharp thin-line arrows and soft-grey image placeholders. */
 .arrow-icon{display:inline-block;width:22px;height:22px;flex:0 0 22px;vertical-align:middle;color:inherit}
+.site-footer .arrow-icon{display:none}
 .button .arrow-icon{width:23px;height:23px;flex-basis:23px}
 .text-link .arrow-icon,.market-link .arrow-icon{width:20px;height:20px;flex-basis:20px}
 .market-link{display:inline-flex;align-items:center;gap:10px}
